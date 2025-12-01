@@ -1,0 +1,7 @@
+{
+  "name": "PrecisionAI - 智能工业视觉检测平台",
+  "description": "基于Gemini 2.5的高精度螺丝长度测量与缺陷检测系统，支持0.01mm级精度分析。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
